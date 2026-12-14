@@ -17,7 +17,6 @@ MiniLeetCode is a distributed code execution platform inspired by online coding 
 - React + Vite frontend
 - Node.js + Express backend
 - Docker-based execution environment
-- Nginx reverse proxy
 - Authentication and role-based access control
 - Resource-constrained execution environment
 
@@ -29,12 +28,6 @@ MiniLeetCode is a distributed code execution platform inspired by online coding 
                     ┌──────────────────┐
                     │     Frontend     │
                     │   React + Vite   │
-                    └────────┬─────────┘
-                             │
-                             ▼
-                    ┌──────────────────┐
-                    │      Nginx       │
-                    │  Reverse Proxy   │
                     └────────┬─────────┘
                              │
                              ▼
@@ -122,7 +115,6 @@ MiniLeetCode/
 | Database           | PostgreSQL              |
 | ORM                | Prisma                  |
 | Sandbox Execution  | Docker                  |
-| Reverse Proxy      | Nginx                   |
 | Container Orchestration | Docker Compose     |
 
 ---
